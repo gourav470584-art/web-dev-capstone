@@ -1,0 +1,39 @@
+:root { --ink:#17212b; --bg:#eef1f0; --card:#fff; --line:#d5dcd9; --field:#1f4d36; --grain:#c98a12; --below:#1f7a4d; --above:#b3541e; }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font-family: system-ui, -apple-system, "Segoe UI", sans-serif; line-height:1.5; }
+.bar { display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap; padding:12px 24px; background:var(--field); color:#fff; }
+.brand { font-family: Georgia, serif; font-size:1.4rem; letter-spacing:.3px; }
+nav { display:flex; align-items:center; gap:16px; flex-wrap:wrap; }
+nav a { color:#dfeee5; text-decoration:none; padding:2px 0; border-bottom:2px solid transparent; }
+nav a.active { border-color:var(--grain); color:#fff; }
+.who { opacity:.8; font-size:.9rem; }
+main { max-width:1100px; margin:24px auto; padding:0 16px; }
+h2 { font-family: Georgia, serif; margin:20px 0 12px; }
+h3 { margin:0 0 4px; } small { color:#667; font-weight:400; }
+.cap { text-transform:capitalize; }
+.card { background:var(--card); border:1px solid var(--line); border-radius:8px; padding:16px; margin-bottom:12px; }
+.narrow { max-width:380px; margin:40px auto; display:flex; flex-direction:column; gap:10px; }
+.row { display:flex; gap:8px; flex-wrap:wrap; align-items:center; }
+.row input { flex:1 1 140px; }
+input, select { padding:9px 10px; border:1px solid var(--line); border-radius:6px; font:inherit; background:#fff; }
+input:focus-visible, select:focus-visible, button:focus-visible, a:focus-visible { outline:2px solid var(--grain); outline-offset:2px; }
+button { padding:9px 16px; border:0; border-radius:6px; background:var(--field); color:#fff; font:inherit; cursor:pointer; }
+button:hover { background:#173b29; }
+button.ghost { background:transparent; border:1px solid currentColor; color:inherit; }
+.bar button.ghost { color:#fff; }
+button.danger { background:#a63a2b; }
+.listing { display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap; align-items:center; }
+.buy { display:flex; gap:8px; align-items:center; } .buy input { width:80px; }
+.split { display:grid; grid-template-columns: 1fr 300px; gap:24px; }
+@media (max-width:800px) { .split { grid-template-columns:1fr; } }
+.tag { display:inline-block; padding:2px 10px; border-radius:99px; font-size:.82rem; font-weight:600; border:1px solid; }
+.tag.below { color:var(--below); background:#e5f4ec; } .tag.above { color:var(--above); background:#fbece2; }
+.tag.equal, .tag.no-mandi-price { color:#556; background:#eef0f2; }
+.trend { list-style:none; margin:8px 0 0; padding:0; }
+.trend li { display:flex; justify-content:space-between; padding:3px 0; border-bottom:1px dashed var(--line); font-size:.92rem; }
+.up { color:var(--above); font-size:.9rem; } .down { color:var(--below); font-size:.9rem; }
+.status { font-size:.82rem; padding:2px 10px; border-radius:99px; background:#eee; text-transform:capitalize; }
+.status.confirmed, .status.completed { background:#e5f4ec; color:var(--below); }
+.status.rejected, .status.cancelled { background:#f6e3df; color:#a63a2b; }
+.status.pending { background:#fbf0d6; color:#8a5e08; }
+.muted { color:#667; } .err { color:#a63a2b; } .note { background:#fbf0d6; padding:8px 12px; border-radius:6px; }
